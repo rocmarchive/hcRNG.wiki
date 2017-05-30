@@ -44,9 +44,9 @@ To Know more about ROCM  refer https://github.com/RadeonOpenCompute/ROCm/blob/ma
 
 ### a. Install using Prebuilt debian ###
 
-  ``wget https://github.com/ROCmSoftwarePlatform/hcBLAS/blob/master/pre-builds/hcblas-master-37ebd24-Linux.deb``
+  ``wget https://github.com/ROCmSoftwarePlatform/hcRNG/blob/master/pre-builds/hcrng-master-184472e-Linux.deb``
         
-  ``sudo dpkg -i hcblas-master-37ebd24-Linux.deb``
+  ``sudo dpkg -i hcrng-master-184472e-Linux.deb``
 
 ### b. Build debian from source ###
     
